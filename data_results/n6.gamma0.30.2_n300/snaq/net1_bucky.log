@@ -1,0 +1,261 @@
+optimization of topology, BL and inheritance probabilities using:
+ hmax = 1,
+ tolerance parameters: ftolRel=1.0e-5, ftolAbs=1.0e-6,
+                       xtolAbs=0.0001, xtolRel=0.001.
+ max number of failed proposals = 100, multiplier M = 10000.
+rootname for files: snaq/net1_bucky
+BEGIN: 10 runs on starting tree (2,3,((4,(6,5):1.1120432388482893):2.397326727288221,1):0.5899976883963428);
+
+main seed 57145
+seed: 57145 for run 1
+Wed Jun 15 11:19:26 2016
+
+ BEGIN SNaQ for run 1, seed 57145 and hmax 1
+Begins heuristic optimization of network------
+
+found best network, now we re-optimize branch lengths and gamma more precisely
+STOPPED by number of failures criteria
+END optTopLevel: found minimizer topology at step 121 (failures: 100) with -loglik=58.01917 and ht_min=[0.03156,1.11273,2.74193,0.68267,0.0]
+PERFORMANCE: total number of moves (proposed, successful, accepted) in general, and to fix gamma=0.0,t=0.0 cases
+	--------moves general--------				 --------moves gamma,t------	
+move	 Num.Proposed	 Num.Successful	 Num.Accepted	 | Num.Proposed	 Num.Successful	 Num.Accepted
+add		 5		 4		 1	 |	 NA 		 NA 		 NA 
+mvorigin	 26		 26		 1	 |	 0		 0		 --
+mvtarget	 26		 26		 0	 |	 0		 0		 --
+chdir		 5		 5		 1	 |	 0		 0		 --
+delete		 0		 0		 0	 |	 0		 0		 --
+nni		 59		 51		 0	 |	 0		 0		 --
+Total		 121		 112		 3	 |	 0		 0		 0
+Proportion	 -- 		 1.0		 0.0	 |	 -- 		 0.0		 0.0
+
+ FINISHED SNaQ for run 1, -loglik of best 58.019171455221944
+(2,((4,(6,(5,#H7:::0.03156260606094303):0.0):1.1127336258054819):2.741929777894515,1):0.682673564401543,(3)#H7:::0.9684373939390569);
+---------------------
+seed: 89232 for run 2
+Wed Jun 15 11:19:34 2016
+
+ BEGIN SNaQ for run 2, seed 89232 and hmax 1 changed starting topology by NNI move
+
+Begins heuristic optimization of network------
+
+found best network, now we re-optimize branch lengths and gamma more precisely
+STOPPED for not having more moves to propose: movesfail [0,25,25,4,0,61], Nmov [217,25,25,4,10000,61]
+END optTopLevel: found minimizer topology at step 117 (failures: 94) with -loglik=43.87798 and ht_min=[0.36403,1.11211,0.77518,1.971,1.87815]
+PERFORMANCE: total number of moves (proposed, successful, accepted) in general, and to fix gamma=0.0,t=0.0 cases
+	--------moves general--------				 --------moves gamma,t------	
+move	 Num.Proposed	 Num.Successful	 Num.Accepted	 | Num.Proposed	 Num.Successful	 Num.Accepted
+add		 1		 1		 1	 |	 NA 		 NA 		 NA 
+mvorigin	 25		 25		 0	 |	 0		 0		 --
+mvtarget	 25		 25		 0	 |	 0		 0		 --
+chdir		 4		 4		 0	 |	 0		 0		 --
+delete		 0		 0		 0	 |	 0		 0		 --
+nni		 61		 40		 0	 |	 1		 1		 --
+Total		 116		 95		 1	 |	 1		 1		 1
+Proportion	 -- 		 1.0		 0.0	 |	 -- 		 1.0		 1.0
+
+ FINISHED SNaQ for run 2, -loglik of best 43.87797863460265
+(2,((((6,5):1.112113227761621,4):1.8781482691811626,#H7:::0.36402903976069906):0.7751770005078257,1):1.971004720117523,(3)#H7:::0.6359709602393009);
+---------------------
+seed: 51522 for run 3
+Wed Jun 15 11:19:39 2016
+
+ BEGIN SNaQ for run 3, seed 51522 and hmax 1
+Begins heuristic optimization of network------
+
+found best network, now we re-optimize branch lengths and gamma more precisely
+STOPPED for not having more moves to propose: movesfail [0,25,25,4,0,61], Nmov [217,25,25,4,10000,61]
+END optTopLevel: found minimizer topology at step 139 (failures: 87) with -loglik=56.71736 and ht_min=[0.08561,0.97168,4.52832,0.58044,0.25797]
+PERFORMANCE: total number of moves (proposed, successful, accepted) in general, and to fix gamma=0.0,t=0.0 cases
+	--------moves general--------				 --------moves gamma,t------	
+move	 Num.Proposed	 Num.Successful	 Num.Accepted	 | Num.Proposed	 Num.Successful	 Num.Accepted
+add		 9		 7		 1	 |	 NA 		 NA 		 NA 
+mvorigin	 26		 26		 0	 |	 0		 0		 --
+mvtarget	 26		 26		 0	 |	 0		 0		 --
+chdir		 5		 5		 1	 |	 0		 0		 --
+delete		 0		 0		 0	 |	 0		 0		 --
+nni		 72		 44		 0	 |	 0		 0		 --
+Total		 138		 108		 2	 |	 0		 0		 0
+Proportion	 -- 		 1.0		 0.0	 |	 -- 		 0.0		 0.0
+
+ FINISHED SNaQ for run 3, -loglik of best 56.71735722580714
+(2,3,(((6,5):0.9716764599091057,(4)#H7:::0.9143871661594555):4.528324346088677,(1,#H7:::0.08561283384054455):0.2579732596950633):0.5804407547093059);
+---------------------
+seed: 62810 for run 4
+Wed Jun 15 11:19:46 2016
+
+ BEGIN SNaQ for run 4, seed 62810 and hmax 1 changed starting topology by NNI move
+
+Begins heuristic optimization of network------
+
+found best network, now we re-optimize branch lengths and gamma more precisely
+STOPPED for not having more moves to propose: movesfail [0,25,25,4,0,61], Nmov [217,25,25,4,10000,61]
+END optTopLevel: found minimizer topology at step 139 (failures: 89) with -loglik=43.87798 and ht_min=[0.36403,0.77517,1.11211,1.97105,1.87816]
+PERFORMANCE: total number of moves (proposed, successful, accepted) in general, and to fix gamma=0.0,t=0.0 cases
+	--------moves general--------				 --------moves gamma,t------	
+move	 Num.Proposed	 Num.Successful	 Num.Accepted	 | Num.Proposed	 Num.Successful	 Num.Accepted
+add		 5		 5		 1	 |	 NA 		 NA 		 NA 
+mvorigin	 27		 27		 1	 |	 0		 0		 --
+mvtarget	 26		 26		 0	 |	 0		 0		 --
+chdir		 6		 6		 2	 |	 0		 0		 --
+delete		 0		 0		 0	 |	 0		 0		 --
+nni		 74		 47		 1	 |	 0		 0		 --
+Total		 138		 111		 5	 |	 0		 0		 0
+Proportion	 -- 		 1.0		 0.0	 |	 -- 		 0.0		 0.0
+
+ FINISHED SNaQ for run 4, -loglik of best 43.87797863423592
+(2,(1,(((6,5):1.1121120382883576,4):1.8781573475390827,#H7:::0.364034359712768):0.7751678290069945):1.9710479236680998,(3)#H7:::0.635965640287232);
+---------------------
+seed: 5049 for run 5
+Wed Jun 15 11:19:53 2016
+
+ BEGIN SNaQ for run 5, seed 5049 and hmax 1 changed starting topology by NNI move
+
+Begins heuristic optimization of network------
+
+found best network, now we re-optimize branch lengths and gamma more precisely
+STOPPED for not having more moves to propose: movesfail [0,25,25,4,0,61], Nmov [217,25,25,4,10000,61]
+END optTopLevel: found minimizer topology at step 126 (failures: 85) with -loglik=43.87798 and ht_min=[0.36403,1.11211,1.97097,1.87814,0.77519]
+PERFORMANCE: total number of moves (proposed, successful, accepted) in general, and to fix gamma=0.0,t=0.0 cases
+	--------moves general--------				 --------moves gamma,t------	
+move	 Num.Proposed	 Num.Successful	 Num.Accepted	 | Num.Proposed	 Num.Successful	 Num.Accepted
+add		 1		 1		 1	 |	 NA 		 NA 		 NA 
+mvorigin	 29		 29		 3	 |	 2		 2		 --
+mvtarget	 28		 28		 0	 |	 2		 2		 --
+chdir		 4		 4		 0	 |	 4		 4		 --
+delete		 0		 0		 0	 |	 0		 0		 --
+nni		 63		 33		 0	 |	 0		 0		 --
+Total		 125		 95		 4	 |	 8		 8		 4
+Proportion	 -- 		 1.0		 0.0	 |	 -- 		 1.0		 0.5
+
+ FINISHED SNaQ for run 5, -loglik of best 43.877978633861424
+((1,((4,(6,5):1.1121113748481353):1.878140377814751,#H7:::0.3640265647783863):0.7751887259030179):1.970970097575581,2,(3)#H7:::0.6359734352216138);
+---------------------
+seed: 56924 for run 6
+Wed Jun 15 11:19:59 2016
+
+ BEGIN SNaQ for run 6, seed 56924 and hmax 1 changed starting topology by NNI move
+
+Begins heuristic optimization of network------
+
+found best network, now we re-optimize branch lengths and gamma more precisely
+STOPPED for not having more moves to propose: movesfail [0,25,25,4,0,61], Nmov [217,25,25,4,10000,61]
+END optTopLevel: found minimizer topology at step 140 (failures: 84) with -loglik=56.71736 and ht_min=[0.08561,0.25797,0.97168,4.52835,0.58044]
+PERFORMANCE: total number of moves (proposed, successful, accepted) in general, and to fix gamma=0.0,t=0.0 cases
+	--------moves general--------				 --------moves gamma,t------	
+move	 Num.Proposed	 Num.Successful	 Num.Accepted	 | Num.Proposed	 Num.Successful	 Num.Accepted
+add		 1		 1		 1	 |	 NA 		 NA 		 NA 
+mvorigin	 32		 32		 3	 |	 0		 0		 --
+mvtarget	 31		 31		 1	 |	 0		 0		 --
+chdir		 9		 9		 0	 |	 0		 0		 --
+delete		 0		 0		 0	 |	 0		 0		 --
+nni		 66		 32		 0	 |	 0		 0		 --
+Total		 139		 105		 5	 |	 0		 0		 0
+Proportion	 -- 		 1.0		 0.0	 |	 -- 		 0.0		 0.0
+
+ FINISHED SNaQ for run 6, -loglik of best 56.71735722592302
+(3,2,((1,#H7:::0.08561311545998672):0.25796957743271426,((5,6):0.9716755852133203,(4)#H7:::0.9143868845400133):4.528352997239995):0.5804399616459389);
+---------------------
+seed: 13974 for run 7
+Wed Jun 15 11:20:11 2016
+
+ BEGIN SNaQ for run 7, seed 13974 and hmax 1 changed starting topology by NNI move
+
+Begins heuristic optimization of network------
+
+found best network, now we re-optimize branch lengths and gamma more precisely
+STOPPED for not having more moves to propose: movesfail [0,25,25,4,0,61], Nmov [217,25,25,4,10000,61]
+END optTopLevel: found minimizer topology at step 130 (failures: 88) with -loglik=19.67098 and ht_min=[0.21592,3.53894,2.02878,0.58992,10.0]
+PERFORMANCE: total number of moves (proposed, successful, accepted) in general, and to fix gamma=0.0,t=0.0 cases
+	--------moves general--------				 --------moves gamma,t------	
+move	 Num.Proposed	 Num.Successful	 Num.Accepted	 | Num.Proposed	 Num.Successful	 Num.Accepted
+add		 2		 2		 1	 |	 NA 		 NA 		 NA 
+mvorigin	 29		 29		 0	 |	 0		 0		 --
+mvtarget	 26		 26		 0	 |	 0		 0		 --
+chdir		 8		 8		 2	 |	 0		 0		 --
+delete		 0		 0		 0	 |	 0		 0		 --
+nni		 64		 37		 1	 |	 0		 0		 --
+Total		 129		 102		 4	 |	 0		 0		 0
+Proportion	 -- 		 1.0		 0.0	 |	 -- 		 0.0		 0.0
+
+ FINISHED SNaQ for run 7, -loglik of best 19.67098061246273
+(2,3,(((6,(5,#H7:::0.21591771751792038):10.0):3.538936346422389,(4)#H7:::0.7840822824820797):2.0287780835789726,1):0.5899238922145336);
+---------------------
+seed: 23346 for run 8
+Wed Jun 15 11:20:18 2016
+
+ BEGIN SNaQ for run 8, seed 23346 and hmax 1 changed starting topology by NNI move
+
+Begins heuristic optimization of network------
+
+found best network, now we re-optimize branch lengths and gamma more precisely
+STOPPED for not having more moves to propose: movesfail [0,25,25,4,0,61], Nmov [217,25,25,4,10000,61]
+END optTopLevel: found minimizer topology at step 130 (failures: 87) with -loglik=43.87798 and ht_min=[0.36399,1.87805,1.11211,1.97061,0.77531]
+PERFORMANCE: total number of moves (proposed, successful, accepted) in general, and to fix gamma=0.0,t=0.0 cases
+	--------moves general--------				 --------moves gamma,t------	
+move	 Num.Proposed	 Num.Successful	 Num.Accepted	 | Num.Proposed	 Num.Successful	 Num.Accepted
+add		 2		 2		 1	 |	 NA 		 NA 		 NA 
+mvorigin	 27		 27		 2	 |	 0		 0		 --
+mvtarget	 29		 29		 0	 |	 0		 0		 --
+chdir		 7		 7		 0	 |	 0		 0		 --
+delete		 0		 0		 0	 |	 0		 0		 --
+nni		 64		 35		 1	 |	 0		 0		 --
+Total		 129		 100		 4	 |	 0		 0		 0
+Proportion	 -- 		 1.0		 0.0	 |	 -- 		 0.0		 0.0
+
+ FINISHED SNaQ for run 8, -loglik of best 43.87797864409155
+(2,(1,(((6,5):1.1121125470135724,4):1.878054556132184,#H7:::0.36398852184298464):0.7753112242287932):1.9706089255933184,(3)#H7:::0.6360114781570154);
+---------------------
+seed: 4818 for run 9
+Wed Jun 15 11:20:24 2016
+
+ BEGIN SNaQ for run 9, seed 4818 and hmax 1 changed starting topology by NNI move
+
+Begins heuristic optimization of network------
+
+found best network, now we re-optimize branch lengths and gamma more precisely
+STOPPED for not having more moves to propose: movesfail [0,25,25,4,0,61], Nmov [217,25,25,4,10000,61]
+END optTopLevel: found minimizer topology at step 136 (failures: 81) with -loglik=19.67098 and ht_min=[0.21592,10.0,0.58992,2.02878,3.53894]
+PERFORMANCE: total number of moves (proposed, successful, accepted) in general, and to fix gamma=0.0,t=0.0 cases
+	--------moves general--------				 --------moves gamma,t------	
+move	 Num.Proposed	 Num.Successful	 Num.Accepted	 | Num.Proposed	 Num.Successful	 Num.Accepted
+add		 1		 1		 1	 |	 NA 		 NA 		 NA 
+mvorigin	 30		 30		 2	 |	 0		 0		 --
+mvtarget	 31		 31		 0	 |	 0		 0		 --
+chdir		 9		 9		 2	 |	 0		 0		 --
+delete		 0		 0		 0	 |	 0		 0		 --
+nni		 64		 29		 0	 |	 0		 0		 --
+Total		 135		 100		 5	 |	 0		 0		 0
+Proportion	 -- 		 1.0		 0.0	 |	 -- 		 0.0		 0.0
+
+ FINISHED SNaQ for run 9, -loglik of best 19.670980612461243
+(2,3,(1,((6,(5,#H7:::0.21591771490232986):10.0):3.5389364970865325,(4)#H7:::0.7840822850976701):2.028778329265997):0.5899238207908978);
+---------------------
+seed: 29317 for run 10
+Wed Jun 15 11:20:31 2016
+
+ BEGIN SNaQ for run 10, seed 29317 and hmax 1 changed starting topology by NNI move
+
+Begins heuristic optimization of network------
+
+found best network, now we re-optimize branch lengths and gamma more precisely
+STOPPED by number of failures criteria
+END optTopLevel: found minimizer topology at step 114 (failures: 100) with -loglik=44.05239 and ht_min=[1.1121,2.27313,0.54208,0.20061]
+PERFORMANCE: total number of moves (proposed, successful, accepted) in general, and to fix gamma=0.0,t=0.0 cases
+	--------moves general--------				 --------moves gamma,t------	
+move	 Num.Proposed	 Num.Successful	 Num.Accepted	 | Num.Proposed	 Num.Successful	 Num.Accepted
+add		 1		 1		 1	 |	 NA 		 NA 		 NA 
+mvorigin	 25		 25		 0	 |	 0		 0		 --
+mvtarget	 25		 25		 0	 |	 0		 0		 --
+chdir		 4		 4		 0	 |	 0		 0		 --
+delete		 0		 0		 0	 |	 0		 0		 --
+nni		 59		 49		 1	 |	 0		 0		 --
+Total		 114		 104		 2	 |	 0		 0		 0
+Proportion	 -- 		 1.0		 0.0	 |	 -- 		 0.0		 0.0
+
+ FINISHED SNaQ for run 10, -loglik of best 44.05238552858674
+(3,(((6,5):1.1120989624312632,4):2.273128767510671,(1,#H7:::0.2701088681386802):1.3574555452236219):1.3574555452236219,(2)#H7:::0.7298911318613198);
+---------------------
+
+Wed Jun 15 11:20:37 2016
+MaxNet is (2,3,(1,((6,(5,#H7:::0.21591771490232986):10.0):3.5389364970865325,(4)#H7:::0.7840822850976701):2.028778329265997):0.5899238207908978); 
+with -loglik 19.670980612461243
