@@ -174,4 +174,4 @@ $ pwd
 ```
 
 Next: combining gene trees samples to get concordance factors with
-[BUCKy](https://github.com/crsl4/PhyloNetworks.jl/wiki/Quartet-CF:-BUCKy).
+[BUCKy](https://github.com/JuliaPhylo/v0.16PhyloNetworks-wiki-tutorial/wiki/Quartet-CF:-BUCKy).

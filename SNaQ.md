@@ -242,10 +242,10 @@ Help/bugs/errors
 ----------------
 
 - PhyloNetworks [google group](https://groups.google.com/forum/#!forum/phylonetworks-users)
-- check the [issues](https://github.com/crsl4/PhyloNetworks.jl/issues)
+- check the [issues](https://github.com/JuliaPhylo/v0.16PhyloNetworks-wiki-tutorial/issues)
   open on GitHub, open a new one if the problem that you are encountering is new
 - email us
 
 
-Next: how to [choose](https://github.com/crsl4/PhyloNetworks.jl/wiki/Choice-of-number-of-hybridizations)
+Next: how to [choose](https://github.com/JuliaPhylo/v0.16PhyloNetworks-wiki-tutorial/wiki/Choice-of-number-of-hybridizations)
 the number of reticulations.

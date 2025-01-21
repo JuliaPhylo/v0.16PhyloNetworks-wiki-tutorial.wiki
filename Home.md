@@ -11,18 +11,18 @@ There is another newer [online tutorial](https://solislemuslab.github.io/snaq-tu
 
 ## topics covered
 
-<!-- - [requirements](https://github.com/crsl4/PhyloNetworks.jl/wiki/Workshop-Requirements) -->
-- [example data](https://github.com/crsl4/PhyloNetworks.jl/wiki/Example-Data)
+<!-- - [requirements](https://github.com/JuliaPhylo/v0.16PhyloNetworks-wiki-tutorial/wiki/Workshop-Requirements) -->
+- [example data](https://github.com/JuliaPhylo/v0.16PhyloNetworks-wiki-tutorial/wiki/Example-Data)
   to download
-- [TICR pipeline](https://github.com/crsl4/PhyloNetworks.jl/wiki/TICR-from-alignments-to-quartet-concordance-factors)
+- [TICR pipeline](https://github.com/JuliaPhylo/v0.16PhyloNetworks-wiki-tutorial/wiki/TICR-from-alignments-to-quartet-concordance-factors)
   overview:
   from sequences to quartet concordance factors
   (CFs, proportion of genes having a particular history)
-- [PhyloNetworks](https://github.com/crsl4/PhyloNetworks.jl/wiki/PhyloNetworks-estimate-&-plot-phylogenetic-networks)
+- [PhyloNetworks](https://github.com/JuliaPhylo/v0.16PhyloNetworks-wiki-tutorial/wiki/PhyloNetworks-estimate-&-plot-phylogenetic-networks)
   for network estimation:
   from quartet CFs or gene trees to phylogenetic networks,
   and bootstrap analysis to understand network uncertainty
-- [TICR test](https://github.com/crsl4/PhyloNetworks.jl/wiki/TICR-test-tree-versus-network):
+- [TICR test](https://github.com/JuliaPhylo/v0.16PhyloNetworks-wiki-tutorial/wiki/TICR-test-tree-versus-network):
   is a population tree with ILS sufficient (vs network)?
 
 ## Set-up
@@ -81,7 +81,7 @@ You can open julia by typing `julia` in the terminal.
     - analyze each locus with RAxML, including bootstrap
     - estimate a species tree with ASTRAL
 
-- Julia package [PhyloNetworks](https://github.com/crsl4/PhyloNetworks.jl)
+- Julia package [PhyloNetworks](https://github.com/JuliaPhylo/v0.16PhyloNetworks-wiki-tutorial)
   with SNaQ (Species Network applying Quartets)
 
     - read the quartet concordance factors

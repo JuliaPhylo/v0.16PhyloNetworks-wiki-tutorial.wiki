@@ -36,4 +36,4 @@ A good place this tree in the bucky folder:
     1_seqgen.BUCKy.tar 1_seqgen.CFs.csv 1_seqgen.QMC.tre 1_seqgen.mb.tar 1_seqgen.mbsum.tar.gz
 
 Next: an alternative pipeline to get gene trees and species tree with
-[RAxML & ASTRAL](https://github.com/crsl4/PhyloNetworks.jl/wiki/Gene-Trees-RAxML).
+[RAxML & ASTRAL](https://github.com/JuliaPhylo/v0.16PhyloNetworks-wiki-tutorial/wiki/Gene-Trees-RAxML).

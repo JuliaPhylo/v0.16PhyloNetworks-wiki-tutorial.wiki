@@ -88,4 +88,4 @@ corresponds to simulated data from a network with 3 hybridizations, and `snaqnet
 The other components in the output `out` (as well as input arguments) are explained in the documentation [here](https://cecileane.github.io/QuartetNetworkGoodnessFit.jl/dev/lib/public/#QuartetNetworkGoodnessFit.quarnetGoFtest!-Tuple{HybridNetwork,%20DataFrames.DataFrame,%20Bool}).
 
 Next: perform and summarize a
-[bootstrap](https://github.com/crsl4/PhyloNetworks.jl/wiki/Bootstrap-analysis) analysis
+[bootstrap](https://github.com/JuliaPhylo/v0.16PhyloNetworks-wiki-tutorial/wiki/Bootstrap-analysis) analysis

@@ -75,4 +75,4 @@ $ pwd
 ```
 
 Next:
-[gene trees with MrBayes](https://github.com/crsl4/PhyloNetworks.jl/wiki/Gene-Trees-MrBayes)
+[gene trees with MrBayes](https://github.com/JuliaPhylo/v0.16PhyloNetworks-wiki-tutorial/wiki/Gene-Trees-MrBayes)

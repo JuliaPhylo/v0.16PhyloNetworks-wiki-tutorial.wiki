@@ -3,7 +3,7 @@ There are two ways to download the input data files:
 - navigate to where you want the data, then clone the repository that
   contains both this tutorial and the files:
 
-  `git clone https://github.com/crsl4/PhyloNetworks.jl.wiki.git`
+  `git clone https://github.com/JuliaPhylo/v0.16PhyloNetworks-wiki-tutorial.wiki.git`
 
   The repository will appear as a directory named `PhyloNetworks.jl.wiki`.
   Inside, you should find a directory `data_results`:

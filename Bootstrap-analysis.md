@@ -228,5 +228,5 @@ std(BSgam[:,2])
 ```
 
 Next: formal
-[TICR test](https://github.com/crsl4/PhyloNetworks.jl/wiki/TICR-test-tree-versus-network)
+[TICR test](https://github.com/JuliaPhylo/v0.16PhyloNetworks-wiki-tutorial/wiki/TICR-test-tree-versus-network)
 to test a tree with ILS only.

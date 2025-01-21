@@ -4,14 +4,14 @@ may include gene flow or hybridization
 
 ## overview
 
-- [Introduction](https://github.com/crsl4/PhyloNetworks.jl/wiki/Introduction):
+- [Introduction](https://github.com/JuliaPhylo/v0.16PhyloNetworks-wiki-tutorial/wiki/Introduction):
   explicit networks, introduction to Julia and simple functions in
   PhyloNetworks: read/write/plot/root networks.
-- [SNaQ](https://github.com/crsl4/PhyloNetworks.jl/wiki/SNaQ): maximum
+- [SNaQ](https://github.com/JuliaPhylo/v0.16PhyloNetworks-wiki-tutorial/wiki/SNaQ): maximum
   pseudolikelihood estimation of networks.
 - [Choice of number of
-  hybridizations](https://github.com/crsl4/PhyloNetworks.jl/wiki/Choice-of-number-of-hybridizations)
-- [Bootstrap analysis](https://github.com/crsl4/PhyloNetworks.jl/wiki/Bootstrap-analysis)
+  hybridizations](https://github.com/JuliaPhylo/v0.16PhyloNetworks-wiki-tutorial/wiki/Choice-of-number-of-hybridizations)
+- [Bootstrap analysis](https://github.com/JuliaPhylo/v0.16PhyloNetworks-wiki-tutorial/wiki/Bootstrap-analysis)
 
 
 ## files

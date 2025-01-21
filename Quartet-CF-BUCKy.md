@@ -52,12 +52,12 @@ taxon1  taxon2  taxon3  taxon4  CF12.34               CF12.34_lo          CF12.3
 <!-- for 300 genes: <br><img src="screenshots/CFtable.png" width="800"> -->
 
 This will be the input to
-[SNaQ](https://github.com/crsl4/PhyloNetworks.jl/wiki/PhyloNetworks-estimate-&-plot-phylogenetic-networks):
+[SNaQ](https://github.com/JuliaPhylo/v0.16PhyloNetworks-wiki-tutorial/wiki/PhyloNetworks-estimate-&-plot-phylogenetic-networks):
 to estimate a phylogenetic tree or network.
 SNaQ will also need a topology to start the network search,
 like a first estimate of a species tree. We can use a tree from Quartet MaxCut (next step).
 Alternatively, we can run RAxml on each locus and then run ASTRAL
-[(here)](https://github.com/crsl4/PhyloNetworks.jl/wiki/Gene-Trees:-RAxML).
+[(here)](https://github.com/JuliaPhylo/v0.16PhyloNetworks-wiki-tutorial/wiki/Gene-Trees:-RAxML).
 
 Back to BUCKy analyses: If the tree samples from MrBayes have already been summarized with
 `mbsum`, the script `bucky.pl` can take these in (instead of tree samples from MrBayes)
@@ -68,4 +68,4 @@ Then run `bucky.pl` like this:
 `bucky.pl my-mbsum.tar.gz -s -o bucky-output`.
 
 Next: get a species tree from quartet CFs with
-[Quartet MaxCut](https://github.com/crsl4/PhyloNetworks.jl/wiki/Species-tree-from-quartet-CFs-QMC).
+[Quartet MaxCut](https://github.com/JuliaPhylo/v0.16PhyloNetworks-wiki-tutorial/wiki/Species-tree-from-quartet-CFs-QMC).

@@ -25,7 +25,7 @@ Please install these, prior to the workshop:
   ```export PATH="$PATH:/Applications/Julia-0.6.3.app/Contents/Resources/julia/bin"```
 
 
-- [PhyloNetworks](https://github.com/crsl4/PhyloNetworks.jl) package (for network estimation).
+- [PhyloNetworks](https://github.com/JuliaPhylo/v0.16PhyloNetworks-wiki-tutorial) package (for network estimation).
   To install it, simply open Julia (open the app or type `julia` on the command line)
   and do this: `Pkg.add("PhyloNetworks")`.
   For plots, also install [PhyloPlots](https://github.com/cecileane/PhyloPlots.jl)

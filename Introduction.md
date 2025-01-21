@@ -135,4 +135,4 @@ folder `baseline.gamma0.3_n30`. If you are using your own data, make
 sure that you are in the folder where the data are.
 
 Next: estimate a network from data with
-[SNaQ](https://github.com/crsl4/PhyloNetworks.jl/wiki/SNaQ).
+[SNaQ](https://github.com/JuliaPhylo/v0.16PhyloNetworks-wiki-tutorial/wiki/SNaQ).
