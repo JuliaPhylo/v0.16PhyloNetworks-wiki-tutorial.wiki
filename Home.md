@@ -3,9 +3,9 @@ phylogenetic networks,
 used at the 2018 & 2019 [MBL](https://molevol.mbl.edu/index.php/Main_Page)
 workshop on molecular evolution (earlier version for a [2016 workshop](http://tandy.cs.illinois.edu/symposium-2016.html)).
 <!-- also at the 2019 [Midwest](https://phylosdd.github.io/MidwestPhylo2019/) Phylogenetics Workshop -->
-It covers steps to go from a bunch of multiple alignments
-(aligned gene sequences, or loci) to a phylogenetic network displaying the relationships
-between the species in the alignments
+It covers steps of the TICR pipeline to go from a bunch of multiple alignments
+(aligned gene sequences, or loci) to a concordance factors. These concordance factors can then be used to estimate
+ a phylogenetic network that displays the relationships between the species in the alignments.
 
 There is another newer [online tutorial](https://solislemuslab.github.io/snaq-tutorial/) created as part of the workshop in the Kew Royal Botanical Gardens: [Methodological Advances in Reticulate Evolution](https://gtiley.github.io/RBG-Networks/about/) taught in November 2023.
 
@@ -18,10 +18,6 @@ There is another newer [online tutorial](https://solislemuslab.github.io/snaq-tu
   overview:
   from sequences to quartet concordance factors
   (CFs, proportion of genes having a particular history)
-- [PhyloNetworks](https://github.com/JuliaPhylo/v0.16PhyloNetworks-wiki-tutorial/wiki/PhyloNetworks-estimate-&-plot-phylogenetic-networks)
-  for network estimation:
-  from quartet CFs or gene trees to phylogenetic networks,
-  and bootstrap analysis to understand network uncertainty
 - [TICR test](https://github.com/JuliaPhylo/v0.16PhyloNetworks-wiki-tutorial/wiki/TICR-test-tree-versus-network):
   is a population tree with ILS sufficient (vs network)?
 
@@ -33,21 +29,6 @@ There is another newer [online tutorial](https://solislemuslab.github.io/snaq-tu
 - Download [TICR](https://github.com/nstenz/TICR)
 - Download [QuartetMaxCut](http://research.haifa.ac.il/%7Essagi/software/QMCN.tar.gz)
 - Download [MrBayes](http://nbisweden.github.io/MrBayes/)
-- [Download](https://julialang.org) julia and
-  follow instructions to install julia
-- Install the necessary packages: open julia then type
-    ```julia
-    using Pkg # to use functions that manage packages
-    Pkg.add("PhyloNetworks") # to download & install package PhyloNetworks
-    Pkg.add("PhyloPlots")
-    Pkg.add("RCall")      # packaage to call R from within julia
-    Pkg.add("CSV")        # to read from / write to text files, e.g. csv files
-    Pkg.add("DataFrames") # to create & manipulate data frames
-    Pkg.add("StatsModels")# for regression formulas
-    using PhyloNetworks   # may take some time: pre-compiles functions in that package
-    using PhyloPlots
-    ```
-    and close julia with `exit()`.
 
 ### for MBL workshop
 
@@ -64,8 +45,6 @@ cp -r moledata/phylo-networks ./
 cd phylo-networks
 ```
 
-You can open julia by typing `julia` in the terminal.
-
 ## more details
 
 - [TICR](https://github.com/nstenz/TICR) pipeline
@@ -81,14 +60,6 @@ You can open julia by typing `julia` in the terminal.
     - analyze each locus with RAxML, including bootstrap
     - estimate a species tree with ASTRAL
 
-- Julia package [PhyloNetworks](https://github.com/JuliaPhylo/v0.16PhyloNetworks-wiki-tutorial)
-  with SNaQ (Species Network applying Quartets)
-
-    - read the quartet concordance factors
-    - estimate a phylogenetic network
-    - choose the number of reticulations
-    - run a bootstrap analysis
-    - plot bootstrap support for tree edges, and for hybridizations
 
 - TICR test in the R package [phylolm](https://github.com/lamho86/phylolm)
   (Testing Incongruence Checking in R)
